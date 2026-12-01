@@ -12,7 +12,7 @@ them.
 [Secondhand Stakes: Online Sports Gambling Legalization and Adolescent Mental Health]{.wip}
 
 ::: {.abstract}
-Adverse mental health outcomes amongst adolescents in the US have risen over
+**Abstract:** Adverse mental health outcomes amongst adolescents in the US have risen over
 the past two decades. Online behavior and content serve as a popular
 explanation for these trends, yet causal evidence for this claim is limited.
 This paper examines one of these online behaviors: sports gambling. Using a
