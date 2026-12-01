@@ -239,3 +239,8 @@ a:hover {
   color: var(--muted);
   font-size: 0.95rem;
 }
+
+.paper .abstract p {
+  margin-top: 0.4rem;
+  font-size: 0.95rem;
+}
