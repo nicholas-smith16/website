@@ -25,7 +25,7 @@ policies that shape them.
 A couple of projects in progress...
 
 ::: {.arrows}
-- [Secondhand Stakes: Online Sports Gambling Legalization and Adolescent Mental Health]{.wip}
+- [Secondhand Stakes: Online Sports Gambling Legalization and Adolescent Mental Health](assets/smith_secondhand_stakes.pdf)
 - [Male Entry to Female-Dominated Occupations]{.wip}
 - [Screentime Prescriptions: Edtech Investment and ADHD Diagnoses]{.wip}
 :::
