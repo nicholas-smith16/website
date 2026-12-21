@@ -11,8 +11,6 @@ them.
 ::: {.paper}
 [Secondhand Stakes: Online Sports Gambling Legalization and Adolescent Mental Health](assets/smith_secondhand_stakes.pdf)
 
-[December 2026]{.meta}
-
 <details class="abstract">
 <summary>Abstract</summary>
 
