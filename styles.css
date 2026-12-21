@@ -240,6 +240,19 @@ a:hover {
   font-size: 0.95rem;
 }
 
+/* Abstract dropdown: a native <details>, so it works without JS and the
+   browser handles keyboard/screen-reader semantics. */
+.paper .abstract summary {
+  color: var(--muted);
+  font-size: 0.95rem;
+  cursor: pointer;
+  width: fit-content;
+}
+
+.paper .abstract summary:hover {
+  color: var(--fg);
+}
+
 .paper .abstract p {
   margin-top: 0.4rem;
   font-size: 0.95rem;
